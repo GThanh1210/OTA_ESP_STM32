@@ -889,13 +889,6 @@ C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/Gatt_Gap/CM
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/Gatt_Gap/CMakeFiles/install.dir
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/Gatt_Gap/CMakeFiles/install/local.dir
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/Gatt_Gap/CMakeFiles/install/strip.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/__idf_CRC32.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/edit_cache.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/rebuild_cache.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/list_install_components.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/install.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/install/local.dir
-C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/CMakeFiles/install/strip.dir
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/main/CMakeFiles/__idf_main.dir
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/main/CMakeFiles/edit_cache.dir
 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/main/CMakeFiles/rebuild_cache.dir

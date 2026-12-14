@@ -1,0 +1,24 @@
+Command: ninja all
+[1/10] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\84899\Desktop\ESP32\Project_ESP32\OTA_BLE_ESP\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6590 bytes. 0xa70 bytes (9%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/OTA_BLE_ESP.c.obj
+C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/main/OTA_BLE_ESP.c:47:13: warning: 'on_ble_data_disconnect' defined but not used [-Wunused-function]
+   47 | static void on_ble_data_disconnect(void)
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/main/OTA_BLE_ESP.c:25:13: warning: 'on_ble_data_recevied' defined but not used [-Wunused-function]
+   25 | static void on_ble_data_recevied(const uint8_t *data, uint16_t len)
+      |             ^~~~~~~~~~~~~~~~~~~~
+[5/10] Linking C static library esp-idf\main\libmain.a
+[6/10] Generating esp-idf/esp_system/ld/sections.ld
+[7/10] Building C object CMakeFiles/OTA_BLE_ESP.elf.dir/project_elf_src_esp32.c.obj
+[8/10] Linking CXX executable OTA_BLE_ESP.elf
+FAILED: OTA_BLE_ESP.elf 
+C:\WINDOWS\system32\cmd.exe /C "cd . && C:\Espressif\tools\xtensa-esp-elf\esp-14.2.0_20260121\xtensa-esp-elf\bin\xtensa-esp32-elf-g++.exe @"C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/toolchain/cxxflags" @"C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/toolchain/ldflags"   -Wl,--cref -Wl,--defsym=IDF_TARGET_ESP32=0 -Wl,--Map=C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/OTA_BLE_ESP.map -Wl,--no-warn-rwx-segments -Wl,--orphan-handling=warn -fno-lto -Wl,--gc-sections -Wl,--warn-common -T esp32.peripherals.ld -T esp32.rom.ld -T esp32.rom.api.ld -T esp32.rom.libgcc.ld -T esp32.rom.newlib-data.ld -T esp32.rom.syscalls.ld -T esp32.rom.libc-funcs.ld -T esp32.rom.newlib-reent-funcs.ld -T memory.ld -T sections.ld @CMakeFiles\OTA_BLE_ESP.elf.rsp -o OTA_BLE_ESP.elf && cd ."
+C:/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld.exe: esp-idf/freertos/libfreertos.a(app_startup.c.obj):(.literal.main_task+0x20): undefined reference to `app_main'
+C:/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin/../lib/gcc/xtensa-esp-elf/14.2.0/../../../../xtensa-esp-elf/bin/ld.exe: esp-idf/freertos/libfreertos.a(app_startup.c.obj): in function `main_task':
+C:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/app_startup.c:213:(.text.main_task+0x65): undefined reference to `app_main'
+collect2.exe: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.

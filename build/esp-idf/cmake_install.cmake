@@ -569,11 +569,6 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/CRC32/cmake_install.cmake")
-endif()
-
-if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  # Include the install script for the subdirectory.
   include("C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build/esp-idf/main/cmake_install.cmake")
 endif()
 

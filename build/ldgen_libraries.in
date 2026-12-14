@@ -162,7 +162,5 @@ $<TARGET_FILE:idf::spiffs>
 $<TARGET_FILE:idf::wifi_provisioning>
 $<TARGET_FILE:__idf_json>
 $<TARGET_FILE:idf::Gatt_Gap>
-$<TARGET_FILE:idf::CRC32>
 $<TARGET_FILE:idf::main>
 $<TARGET_FILE:__idf_Gatt_Gap>
-$<TARGET_FILE:__idf_CRC32>

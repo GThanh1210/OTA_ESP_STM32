@@ -9,13 +9,15 @@
 #include "driver/gpio.h"
 
 #include "esp_log.h"
-#include "nvs_flash.h"
+//#include "nvs_flash.h"
+#include "nimble/nimble_port.h"
 #include "nimble/nimble_port_freertos.h"
 #include "host/ble_hs.h"
+#include "host/util/util.h"
 #include "services/gap/ble_svc_gap.h"
 #include "services/gatt/ble_svc_gatt.h"
 
-//Callback day mang du lieu tho nhan tu Client (0x1221) sang tang OTA
+//Callback day mang du lieu tho nhan tu Client sang tang OTA
 typedef void (*gatt_rx_data_cb_t)(const uint8_t *data, uint16_t len);
 
 //Callback bao hieu Client vua ngat ket noi BLE de reset phien OTA
