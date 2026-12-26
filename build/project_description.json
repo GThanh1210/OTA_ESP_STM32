@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "OTA_BLE_ESP",
-    "project_version":    "0a8a581-dirty",
+    "project_version":    "b3e680b-dirty",
     "project_path":       "C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP",
     "idf_path":           "C:/Espressif/frameworks/esp-idf-v5.5.6",
     "build_dir":          "C:/Users/84899/Desktop/ESP32/Project_ESP32/OTA_BLE_ESP/build",
